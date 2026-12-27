@@ -11,7 +11,7 @@
 |---|---|---:|
 | [Robert Harland (2011)](HARLAND-2011-dimensions.md) | مدل مفهومی ماهیت و پیوند عمل، فکر، زمینه | 7 |
 | [Sue Walker (2017)](WALKER-2017-research-in-graphic-design.md) | غایت ارتباطی، مخاطب، داوری و همکاری | 5 |
-| [Sharon Tan & Gavin Melles (2010)](TAN-MELLES-2010-tool-mediated-activities.md) | شواهد میدانی تفسیر و تصمیم، ابزار و فعالیت | 7 |
+| [Stella Tan & Gavin Melles (2010)](TAN-MELLES-2010-tool-mediated-activities.md) | شواهد میدانی تفسیر و تصمیم، ابزار و فعالیت | 7 |
 | [Robert G. Harland (2020)](HARLAND-2020-graphic-design-studies.md) | تداوم ظرفیت تلفیقی و تنوع حرفه | 4 |
 | مجموع | | 23 |
 

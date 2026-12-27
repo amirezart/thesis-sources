@@ -1,4 +1,4 @@
-# Sharon Tan & Gavin Melles (2010) — فیش‌های ۲–۲–۱ — ماهیت طراحی گرافیک و نقش طراح گرافیک
+# Stella Tan & Gavin Melles (2010) — فیش‌های ۲–۲–۱ — ماهیت طراحی گرافیک و نقش طراح گرافیک
 
 **مأخذ:** Tan, S., & Melles, G. (2010). An activity theory focused case study of graphic designers’ tool-mediated activities during the conceptual design phase. Design Studies, 31(5), 461–478. https://doi.org/10.1016/j.destud.2010.05.002
 
@@ -12,7 +12,7 @@
 
 ## NOTE-20261227-TM10-01
 
-- **منبع:** Sharon Tan & Gavin Melles, 2010
+- **منبع:** Stella Tan & Gavin Melles, 2010
 - **صفحه/مکان:** 461 / PDF 1
 - **نوع:** نقل مستقیم + ترجمه
 - **وضعیت:** راستی‌آزمایی‌شده در سطح متن و مکان؛ در انتظار بازخوانی پژوهشگر
@@ -43,7 +43,7 @@ Tan, S., & Melles, G. (2010). An activity theory focused case study of graphic d
 
 ## NOTE-20261227-TM10-02
 
-- **منبع:** Sharon Tan & Gavin Melles, 2010
+- **منبع:** Stella Tan & Gavin Melles, 2010
 - **صفحه/مکان:** 463–465 / PDF 3–5
 - **نوع:** بازنویسی (ارجاع غیرمستقیم)
 - **وضعیت:** راستی‌آزمایی‌شده در سطح متن و مکان؛ در انتظار بازخوانی پژوهشگر
@@ -72,7 +72,7 @@ Tan, S., & Melles, G. (2010). An activity theory focused case study of graphic d
 
 ## NOTE-20261227-TM10-03
 
-- **منبع:** Sharon Tan & Gavin Melles, 2010
+- **منبع:** Stella Tan & Gavin Melles, 2010
 - **صفحه/مکان:** 465–468 / PDF 5–8
 - **نوع:** بازنویسی (ارجاع غیرمستقیم)
 - **وضعیت:** راستی‌آزمایی‌شده در سطح متن و مکان؛ در انتظار بازخوانی پژوهشگر
@@ -101,7 +101,7 @@ Tan, S., & Melles, G. (2010). An activity theory focused case study of graphic d
 
 ## NOTE-20261227-TM10-04
 
-- **منبع:** Sharon Tan & Gavin Melles, 2010
+- **منبع:** Stella Tan & Gavin Melles, 2010
 - **صفحه/مکان:** 469–471 / PDF 9–11
 - **نوع:** بازنویسی (ارجاع غیرمستقیم)
 - **وضعیت:** راستی‌آزمایی‌شده در سطح متن و مکان؛ در انتظار بازخوانی پژوهشگر
@@ -130,7 +130,7 @@ Tan, S., & Melles, G. (2010). An activity theory focused case study of graphic d
 
 ## NOTE-20261227-TM10-05
 
-- **منبع:** Sharon Tan & Gavin Melles, 2010
+- **منبع:** Stella Tan & Gavin Melles, 2010
 - **صفحه/مکان:** 473–475 / PDF 13–15
 - **نوع:** بازنویسی (ارجاع غیرمستقیم)
 - **وضعیت:** راستی‌آزمایی‌شده در سطح متن و مکان؛ در انتظار بازخوانی پژوهشگر
@@ -159,7 +159,7 @@ Tan, S., & Melles, G. (2010). An activity theory focused case study of graphic d
 
 ## NOTE-20261227-TM10-06
 
-- **منبع:** Sharon Tan & Gavin Melles, 2010
+- **منبع:** Stella Tan & Gavin Melles, 2010
 - **صفحه/مکان:** 475 / PDF 15
 - **نوع:** بازنویسی (ارجاع غیرمستقیم)
 - **وضعیت:** راستی‌آزمایی‌شده در سطح متن و مکان؛ در انتظار بازخوانی پژوهشگر
@@ -188,7 +188,7 @@ Tan, S., & Melles, G. (2010). An activity theory focused case study of graphic d
 
 ## NOTE-20261227-TM10-07
 
-- **منبع:** Sharon Tan & Gavin Melles, 2010
+- **منبع:** Stella Tan & Gavin Melles, 2010
 - **صفحه/مکان:** 476 / PDF 16
 - **نوع:** بازنویسی (ارجاع غیرمستقیم)
 - **وضعیت:** راستی‌آزمایی‌شده در سطح متن و مکان؛ در انتظار بازخوانی پژوهشگر
